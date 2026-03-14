@@ -116,8 +116,12 @@
 
         body {
             margin: 0; padding: 0; background-color: #f0f8ff; display: flex; flex-direction: column;
-            justify-content: center; align-items: center; height: 100vh;
-            font-family: 'PyeojinGothic', sans-serif; color: #333; overflow: hidden;
+    justify-content: center; align-items: center; 
+    min-height: 100vh; /* 🚨 height 앞에 min- 붙이기! (내용 길어지면 화면도 늘어나게) */
+    font-family: 'PyeojinGothic', sans-serif; color: #333; 
+    overflow-x: hidden; /* 🚨 overflow 뒤에 -x 붙이기! (가로 스크롤만 막고 세로는 풀어주기) */
+    padding-top: 30px; /* 폰에서 위아래 짤리지 않게 여백 살짝 추가! */
+    padding-bottom: 50px;
         }
         h1 { color: #0080ff; font-size: 28px; margin-bottom: 20px; font-weight: 700; }
         
